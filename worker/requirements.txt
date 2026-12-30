@@ -107,7 +107,7 @@ pooch==1.9.0
 portalocker==4.4.0
 propcache==0.5.4
 protobuf==7.36.2
-pyarrow==26.0.0
+pyarrow==26.0.1
 pycparser==3.11
 pydantic==2.14.1
 pydantic_core==2.50.1
